@@ -1,0 +1,15 @@
+/* 自由練習版「我的題庫」 */
+.free-materials{display:grid;gap:1rem;padding:1.1rem 1.2rem 1.4rem;border:1px solid #d4deea;border-radius:16px;background:#fff}
+.free-materials-header{display:flex;align-items:flex-start;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.free-materials-header h2{margin:0 0 .3rem;color:#213f69;font-size:1.45rem}
+.free-materials-header p{margin:0;max-width:52rem;color:#4d607a;line-height:1.7}
+.free-materials-tabs{display:flex;gap:.5rem;flex-wrap:wrap;border-bottom:1px solid #e1e8f2;padding-bottom:.6rem}
+.free-materials-tabs button{min-height:44px;padding:.5rem 1rem;border:1px solid #c6d4e8;border-radius:999px;background:#f6f9fd;color:#26406a;font:inherit;font-weight:650;cursor:pointer}
+.free-materials-tabs button.selected{border-color:#2456db;background:#2456db;color:#fff}
+.free-materials-tabs button:disabled{opacity:.6;cursor:not-allowed}
+.free-materials-backup{display:grid;gap:.7rem}
+.free-materials-backup h3{margin:.4rem 0 0;color:#213f69;font-size:1.1rem}
+.free-materials-backup ul{display:grid;gap:.4rem;margin:0;padding:0;list-style:none}
+.free-materials-backup li{display:flex;flex-wrap:wrap;gap:.3rem 1rem;padding:.6rem .8rem;border:1px solid #e1e8f2;border-radius:10px;background:#f8faff}
+.free-materials-backup li span{color:#4d607a}
+@media(max-width:640px){.free-materials{padding:.9rem}.free-materials-header>[data-slot=button]{width:100%}}

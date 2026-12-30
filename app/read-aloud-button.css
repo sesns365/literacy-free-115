@@ -1,0 +1,9 @@
+button.read-aloud-button.read-aloud-button{width:44px;min-width:44px;height:44px;min-height:44px;padding:0;flex:0 0 44px;border-radius:12px;touch-action:manipulation}
+button.read-aloud-button.read-aloud-button svg{width:22px;height:22px}
+.read-aloud-button.read-aloud-button[data-speech-state="playing"]{color:#174ea6;background:#e8f0ff;border-color:#174ea6;box-shadow:0 0 0 2px #b8cdfa}
+.read-aloud-button.read-aloud-button[data-speech-state="loading"]{color:#174ea6;background:#f1f5ff}
+.read-aloud-loading{animation:read-aloud-spin 1s linear infinite}
+@keyframes read-aloud-spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.read-aloud-loading{animation:none}}
+
+.read-aloud-button.read-aloud-button .read-aloud-stop{width:18px;height:18px;fill:currentColor}

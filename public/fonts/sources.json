@@ -1,0 +1,23 @@
+{
+  "retrieved": "2026-10-17",
+  "conversion": "fontTools lossless WOFF2 format conversion; no glyph/name/cmap editing",
+  "fonts": [
+    {
+      "file": "Iansui-Regular",
+      "source": "https://raw.githubusercontent.com/ButTaiwan/iansui/main/fonts/ttf/Iansui-Regular.ttf",
+      "ttfSha256": "7f1aa62e9dcbf40d0ce41a5d3f1e5ea602e66c295778ac6fefb6b84d8ed08bd5",
+      "woff2Sha256": "7897a75eebb20fb7fbc298f617ecbe72089e18eb874ab6c7d0a5e6f496614f73",
+      "woff2Bytes": 2983248,
+      "fontVersion": "Version 1.012"
+    },
+    {
+      "file": "BpmfIansui-Regular",
+      "source": "https://github.com/ButTaiwan/bpmfvs/releases/download/v1.500/BpmfIansui.zip",
+      "ttfSha256": "7a2759ae4e4ef6d4b12618d1375b0a639ca2e73d7963982e5d376dbdaa41165e",
+      "woff2Sha256": "26fbfe60af636d66045d327ab7e0c1f7d16aceb2b2ed8d4ee3a8dead8b5a55f0",
+      "woff2Bytes": 2397884,
+      "fontVersion": "Version 1.500"
+    }
+  ],
+  "mapping": "worksheet-bpmf-glyphs.json extracted from BpmfIansui-Regular glyph components and cmap14; not a pronunciation inference dictionary"
+}

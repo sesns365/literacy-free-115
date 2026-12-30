@@ -1,0 +1,68 @@
+.free-practice-page{width:100%;max-width:1230px;margin:0 auto;padding:24px 28px 40px}.free-practice-intro{display:grid;gap:1rem;margin-bottom:1.1rem}.free-practice-title-row{display:flex;align-items:flex-start;justify-content:space-between;gap:1rem;flex-wrap:wrap}.free-practice-title-row h1{margin:.2rem 0 .35rem;color:#213f69;font-size:clamp(1.65rem,3vw,2.25rem)}.free-practice-title-row p:not(.eyebrow){margin:0;color:#60718a;line-height:1.7}.free-practice-title-row .eyebrow{display:flex;align-items:center;gap:.35rem;margin:0;color:#2456db;font-size:.88rem;font-weight:700}.free-practice-title-row .eyebrow svg{width:1rem;height:1rem}.free-practice-note{display:flex;align-items:flex-start;gap:.7rem;padding:.85rem 1rem;border:1px solid #b9d1f1;border-radius:12px;background:#f3f8ff;color:#35547a;line-height:1.7}.free-practice-note>svg{flex:none;margin-top:.2rem;color:#2456db}.free-practice-note b{color:#244b87}.free-book-picker{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap;color:#35547a;font-weight:650}.free-book-picker select{min-height:44px;min-width:min(430px,100%);border:1px solid #9db6d8;border-radius:9px;background:#fff;padding:.55rem .75rem;color:#213f69;font:inherit}.free-book-picker small{color:#60718a;font-weight:400}.free-practice-page>.literacy-home{padding:0}.free-practice-page .practice-mode-filter-note{max-width:60rem}@media(max-width:640px){.free-practice-page{padding:18px 16px 32px}.free-practice-title-row>[data-slot=button]{width:100%}.free-book-picker{align-items:stretch;flex-direction:column}.free-book-picker select{width:100%}}
+.free-settings{position:sticky;top:8px;z-index:30;margin:0 0 12px auto;width:48px;height:46px}.free-settings summary{list-style:none;display:grid;place-items:center;width:46px;height:46px;cursor:pointer;border:1px solid #a8bedf;border-radius:14px;background:#fff;color:#24477c;box-shadow:0 2px 8px #203b6420}.free-settings summary::-webkit-details-marker{display:none}.free-settings-panel{position:absolute;right:0;top:52px;width:min(320px,calc(100vw - 32px));display:grid;gap:12px;padding:18px;background:#fff;border:1px solid #c8d9ef;border-radius:16px;box-shadow:0 8px 24px #203b642a;color:#213f69}.free-settings-panel label{display:grid;gap:4px;font-weight:600}.free-settings-panel select,.free-settings-panel button{min-height:42px;border:1px solid #a8bedf;border-radius:9px;background:#fff;padding:6px 10px;color:inherit;font:inherit}.free-settings-panel button{cursor:pointer;background:#eef4ff}.free-relation-choice{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:18px 0}.free-relation-choice button{min-width:90px;min-height:44px;border:1px solid #a8bedf;border-radius:12px;background:#fff;color:#213f69;font:inherit;font-weight:700;cursor:pointer}.free-relation-choice button[aria-pressed=true]{background:#315de0;border-color:#315de0;color:white}
+.free-settings-panel label{min-width:0}.free-settings-panel select,.free-settings-panel button{box-sizing:border-box;min-width:0;max-width:100%;width:100%}
+.free-practice-title-settings{display:flex;align-items:center;gap:12px;position:relative}.free-practice-title-settings h1{margin:.2rem 0 .35rem}.free-practice-title-settings .free-settings{position:relative;top:auto;z-index:30;margin:0;flex:0 0 46px;width:46px;height:46px}.free-practice-title-settings .free-settings-panel{left:0;right:auto;width:min(320px,calc(100vw - 32px))}.free-practice-intro-live{margin-bottom:.5rem}.free-practice-intro-live h1{font-size:1.15rem}.free-practice-intro-live .free-settings,.free-practice-intro-live .free-settings summary{width:40px;height:40px}.free-practice-intro-live .free-settings{flex-basis:40px}.free-practice-intro-live .free-settings-panel{top:46px}@media(max-width:640px){.free-practice-title-settings{gap:8px}.free-practice-title-settings .free-settings-panel{left:auto;right:-8px;max-width:calc(100vw - 32px)}}
+.free-practice-title-settings{z-index:30}.free-practice-title-settings .free-settings{position:static}.free-practice-title-settings .free-settings-panel{left:0;right:auto}
+@media(max-width:640px){.free-practice-title-settings .free-settings-panel{left:0;right:auto}}
+.free-settings-panel input[type=range]{width:100%;min-height:36px;accent-color:#315de0}.free-settings-panel .free-reading-toggle{display:flex;align-items:center;gap:8px}.free-reading-toggle input{width:20px;height:20px}.free-practice-page .literacy-game .reading-token b{font-size:clamp(3.2rem,7vw,5.5rem);line-height:1.2}.free-practice-page .literacy-game .reading-token .zhuyin{font-size:clamp(.85rem,2vw,1.2rem);margin-right:.55em}.free-practice-page .literacy-game .sentence-text{font-size:clamp(1.8rem,3.5vw,2.7rem);line-height:1.8}.free-practice-page .word-phonetic-card .zhuyin{font-size:clamp(1.8rem,4vw,2.7rem)}.practice-hint{margin:.5rem auto;max-width:42rem}.practice-hint summary{display:inline-block;cursor:pointer;border:1px solid #a8bedf;border-radius:10px;background:#f2f6ff;color:#24477c;padding:.4rem .8rem;font-weight:700}.practice-hint p{margin:.5rem 0;color:#203a64}
+.free-practice-page .literacy-game .reading-word{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:.25rem .45rem;max-width:100%}
+.free-practice-page .literacy-game .reading-token{display:inline-flex;align-items:center;gap:.08em;white-space:nowrap}
+.free-practice-page .literacy-game .reading-token .zhuyin{font-size:clamp(1.45rem,3vw,1.9rem);margin-right:.55em;align-self:center}
+
+/* Same typefaces and fixed four-row placement as 找字高手. */
+@font-face{font-family:"Free Findword Iansui";src:url('/fonts/findword-Iansui.woff2') format('woff2');font-display:swap}
+@font-face{font-family:"Free Findword Noto";src:url('/fonts/findword-NotoSansTC.woff2') format('woff2');font-display:swap}
+.free-practice-page .free-zhuyin-syllable{display:inline-block;position:relative;width:1.6em;height:4em;flex:0 0 1.6em;vertical-align:middle;font-family:"Free Findword Iansui","Free Findword Noto",sans-serif;line-height:1;letter-spacing:0;font-weight:400;writing-mode:horizontal-tb;text-orientation:upright}
+.free-practice-page .free-zhuyin-stack{position:absolute;left:0;top:var(--fw-stack-top);display:flex;flex-direction:column;align-items:center;width:1em}
+.free-practice-page .free-zhuyin-stack>span{display:block;width:1em;height:1em;line-height:1;text-align:center;letter-spacing:0}
+.free-practice-page .free-zhuyin-tone,.free-practice-page .free-zhuyin-neutral{position:absolute;line-height:1;text-align:center;font-family:"Free Findword Noto",sans-serif}
+.free-practice-page .free-zhuyin-tone{left:.95em;top:var(--fw-tone-top);width:.7em}
+.free-practice-page .free-zhuyin-neutral{left:0;top:calc(var(--fw-stack-top) - .8em);width:1em}
+.free-practice-page .reading-token .free-zhuyin-syllable{font-size:clamp(1.15rem,2.5vw,1.5rem)}
+.free-practice-page .word-phonetic-card .free-zhuyin-syllable{font-size:clamp(1.6rem,3.5vw,2rem)}
+.free-practice-page .word-phonetic-card{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:clamp(1rem,3vw,2rem)}
+.free-practice-page .sentence-token .free-zhuyin-syllable{font-size:.42em}
+.free-phonetic-editor{max-width:48rem;margin:.35rem auto .8rem;text-align:left;border:1px solid #cbd8ed;border-radius:10px;background:#f7faff;padding:.45rem .75rem}.free-phonetic-editor>summary{cursor:pointer;color:#24477c;font-weight:700}.free-phonetic-editor>label{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;margin:.8rem 0}.free-phonetic-editor select{max-width:100%;min-height:42px;border:1px solid #acbddd;border-radius:8px;background:#fff;padding:.4rem}.free-phonetic-fields{display:flex;gap:.5rem;flex-wrap:wrap}.free-phonetic-fields label{display:grid;gap:.25rem;text-align:center;font-weight:700}.free-phonetic-fields input{width:5.2rem;max-width:22vw;min-height:42px;border:1px solid #acbddd;border-radius:8px;padding:.35rem;font:inherit;text-align:center}.free-phonetic-actions{display:flex;gap:.5rem;margin:.75rem 0}.free-phonetic-actions button{min-height:42px;border:1px solid #8da8d5;border-radius:8px;background:#fff;padding:.4rem .8rem;color:#24477c}.free-phonetic-actions button:disabled{opacity:.5}.free-phonetic-editor p{margin:.4rem 0;font-size:.9rem;color:#52698f}
+.free-settings-panel{max-height:calc(100vh - 100px);overflow-y:auto}
+.free-settings-panel .free-phonetic-editor{margin:0;padding:.5rem;max-width:100%}
+.free-settings-panel .free-phonetic-editor>summary{display:list-item;list-style:disclosure-closed;width:auto;height:auto;border:0;border-radius:0;background:none;box-shadow:none;color:#24477c}
+.free-settings-panel .free-phonetic-editor[open]>summary{list-style:disclosure-open}
+.free-settings-panel .free-phonetic-editor>label{display:grid}
+.free-settings-panel .free-phonetic-fields label{flex:1;min-width:0;text-align:left}
+.free-settings-panel .free-phonetic-fields input{box-sizing:border-box;width:100%;max-width:none}
+
+/* 「我的題庫」入口 */
+.free-book-tools{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap}
+@media(max-width:640px){.free-book-tools>[data-slot=button]{width:100%}}
+.free-practice-title-settings{flex-wrap:wrap}
+.free-teacher-tools{margin:0;color:#24477c}
+.free-teacher-tools>summary{cursor:pointer;min-height:46px;display:flex;align-items:center;padding:.55rem .85rem;border:1px solid #a8bedf;border-radius:14px;background:#fff;font-weight:700;white-space:nowrap}
+.free-teacher-tools-panel{position:absolute;top:100%;left:0;z-index:31;width:min(680px,calc(100vw - 32px));max-height:50vh;overflow-y:auto;margin-top:6px;padding:16px;border:1px solid #c8d9ef;border-radius:16px;background:#fff;box-shadow:0 8px 24px #203b642a}
+.free-teacher-tools .practice-progress-panel{margin-top:.8rem}
+.free-teacher-tools-panel>button+button{margin-left:.5rem}
+.free-related-menu{position:relative;color:#24477c;z-index:30}
+.free-related-menu>summary{cursor:pointer;list-style:none;padding:.65rem .85rem;border:1px solid #a8bedf;border-radius:12px;background:#fff;font-weight:700;white-space:nowrap}
+.free-related-menu>summary::-webkit-details-marker{display:none}
+.free-related-panel{position:absolute;right:0;top:100%;width:min(200px,calc(100vw - 32px));margin-top:6px;padding:8px;background:#fff;border:1px solid #c8d9ef;border-radius:12px;box-shadow:0 8px 24px #203b642a}
+.free-related-panel a{display:block;padding:.7rem;border-radius:8px;color:#24477c;text-decoration:none}
+.free-related-panel a:hover,.free-related-panel a:focus-visible{background:#eef4ff}
+.free-worksheets{display:grid;gap:16px;padding:22px;border:1px solid #c8d9ef;border-radius:16px;background:#fff;color:#213f69}
+.free-worksheet-heading{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.free-worksheet-heading h2{margin:0}
+.free-worksheet-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.free-worksheet-form label{display:grid;gap:6px;font-weight:600}.free-worksheet-form select{width:100%;min-height:44px;border:1px solid #a8bedf;border-radius:9px;background:#fff;padding:6px 10px;font:inherit}.free-worksheet-toggle{display:flex;gap:8px;align-items:center}.free-worksheet-toggle input{width:20px;height:20px}.free-worksheet-result{display:grid;gap:12px;padding:16px;border:1px solid #d4e0f1;border-radius:12px}.free-worksheet-actions{display:flex;gap:8px;flex-wrap:wrap}@media(max-width:640px){.free-worksheet-form{grid-template-columns:1fr}}
+.free-worksheet-preview{width:100%;height:620px;border:1px solid #c8d9ef;border-radius:10px;background:#fff}
+@media(max-width:480px){.free-practice-title-settings h1{flex-basis:100%}}
+
+/* Match class practice phonetics to free practice. */
+.class-practice .literacy-game .reading-word{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:.25rem .45rem;max-width:100%}
+.class-practice .literacy-game .reading-token{display:inline-flex;align-items:center;gap:.08em;white-space:nowrap}
+.class-practice .literacy-game .reading-token .zhuyin{font-size:clamp(1.45rem,3vw,1.9rem);margin-right:.55em;align-self:center}
+.class-practice .free-zhuyin-syllable{display:inline-block;position:relative;width:1.6em;height:4em;flex:0 0 1.6em;vertical-align:middle;font-family:"Free Findword Iansui","Free Findword Noto",sans-serif;line-height:1;letter-spacing:0;font-weight:400;writing-mode:horizontal-tb;text-orientation:upright}
+.class-practice .free-zhuyin-stack{position:absolute;left:0;top:var(--fw-stack-top);display:flex;flex-direction:column;align-items:center;width:1em}
+.class-practice .free-zhuyin-stack>span{display:block;width:1em;height:1em;line-height:1;text-align:center;letter-spacing:0}
+.class-practice .free-zhuyin-tone,.class-practice .free-zhuyin-neutral{position:absolute;line-height:1;text-align:center;font-family:"Free Findword Noto",sans-serif}
+.class-practice .free-zhuyin-tone{left:.95em;top:var(--fw-tone-top);width:.7em}
+.class-practice .free-zhuyin-neutral{left:0;top:calc(var(--fw-stack-top) - .8em);width:1em}
+.class-practice .reading-token .free-zhuyin-syllable{font-size:clamp(1.15rem,2.5vw,1.5rem)}
+.class-practice .word-phonetic-card .free-zhuyin-syllable{font-size:clamp(1.6rem,3.5vw,2rem)}
+.class-practice .word-phonetic-card{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:clamp(1rem,3vw,2rem)}
+.class-practice .sentence-token .free-zhuyin-syllable{font-size:.42em}

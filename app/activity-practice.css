@@ -1,0 +1,106 @@
+.literacy-home .literacy-mode-grid{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.activity-question{display:grid;gap:1.25rem;min-width:0}
+.activity-prompt{display:grid;justify-items:center;gap:1rem;padding:1rem 0}
+.activity-question .activity-glyph,.activity-question .activity-shape-word,.activity-question .activity-vocabulary,.activity-question .activity-context{color:#000;text-align:center;overflow-wrap:anywhere}
+.activity-glyph{font-family:'BiauKai','Kaiti TC','標楷體',serif;font-size:clamp(5rem,18vw,8rem);line-height:1.4}
+.activity-shape-word{font-family:'BiauKai','Kaiti TC','標楷體',serif;font-size:clamp(2.8rem,10vw,5rem);line-height:1.5;letter-spacing:.08em}
+.activity-shape-word .shape-blank{display:inline-block;white-space:nowrap;letter-spacing:0;color:#2456a8;font-family:'Microsoft JhengHei','PingFang TC',sans-serif;font-weight:600}
+.activity-vocabulary{font-size:clamp(2rem,7vw,3rem);font-weight:700;line-height:1.6}
+.activity-context{font-size:clamp(1.25rem,4vw,1.6rem);line-height:1.8}
+.activity-choices.shape-choices button{font-family:'BiauKai','Kaiti TC','標楷體',serif;font-size:clamp(2.5rem,10vw,4rem)}
+.shape-option-content{display:grid;justify-items:center;gap:.1rem;line-height:1.4}
+.shape-option-content .shape-option-word{font-family:'Microsoft JhengHei','PingFang TC','Noto Sans TC',sans-serif;font-size:clamp(1.2rem,3.8vw,1.5rem);font-weight:500;line-height:1.6}
+.activity-choice-with-audio{display:grid;grid-template-columns:minmax(0,1fr);gap:.55rem;min-width:0}
+.activity-choice-with-audio.has-audio{grid-template-columns:minmax(0,1fr) 58px}
+.activity-choices.category-choices .activity-choice-answer{position:relative;padding-left:3rem;min-width:0;width:100%;height:100%}
+.activity-option-number{position:absolute;left:.75rem;top:.75rem;display:grid;place-items:center;width:1.6rem;height:1.6rem;border-radius:50%;border:1px solid currentColor;font-size:1rem;font-weight:700;line-height:1;opacity:.8}
+.practice-feedback .feedback-speech{font-size:1rem;background:#fff;color:#243b5e}
+.activity-listen{justify-self:center}
+.activity-audio-controls{display:flex;flex-wrap:wrap;justify-content:center;gap:.65rem}
+.ordering-workspace{border:2px solid #bacbe6;border-radius:1rem;background:#f6f9ff;padding:1rem;display:grid;gap:1rem;min-width:0}
+.ordering-workspace h3{font-size:1.1rem;color:#334155}
+.ordering-answer{list-style:none;display:flex;flex-wrap:wrap;gap:.65rem;margin:0;padding:0;min-height:60px}
+.ordering-answer li{max-width:100%}
+.ordering-answer button,.ordering-bank button{border:2px solid #a8bbdb;border-radius:.75rem;background:#fff;color:#000;min-height:52px;padding:.7rem .95rem;font-size:clamp(1.25rem,4vw,1.65rem);line-height:1.6;display:inline-flex;align-items:center;justify-content:center;gap:.55rem;max-width:100%;overflow-wrap:anywhere}
+.ordering-answer button{border-color:#2456db;background:#eaf0ff}
+.ordering-answer button:hover:not(:disabled),.ordering-bank button:hover:not(:disabled){border-color:#2456db;background:#edf3ff}
+.ordering-position{font-family:inherit;font-size:.8rem;color:#2456db;border:1px solid #aec3ed;border-radius:50%;width:1.4rem;height:1.4rem;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}
+.ordering-bank{display:flex;flex-wrap:wrap;gap:.75rem;justify-content:center}
+.ordering-token{display:flex;align-items:stretch;gap:.35rem;min-width:0;max-width:100%}
+.ordering-token-select{min-width:0;flex:1 1 auto}
+.activity-choices .activity-option-speech,.ordering-bank .activity-option-speech{display:flex;flex-direction:column;align-items:center;justify-content:center;flex:0 0 58px;gap:.2rem;min-height:58px;width:58px;padding:.45rem .2rem;border:2px solid #9ab2d6;border-radius:.75rem;background:#f2f6ff;color:#243b5e;font-family:inherit;font-size:.9rem;font-weight:600;line-height:1.3;white-space:normal}
+.activity-choices .activity-option-speech svg,.ordering-bank .activity-option-speech svg{width:1.4rem;height:1.4rem;flex-shrink:0}
+.activity-choices .activity-option-speech:hover:not(:disabled),.ordering-bank .activity-option-speech:hover:not(:disabled){border-color:#2456db;background:#e5eeff}
+.activity-question .activity-option-speech:disabled{opacity:.5}
+.ordering-bank button[aria-pressed=true]{color:#667085;border-style:dashed;background:#f1f4f9}
+.ordering-bank button svg{flex-shrink:0}
+.ordering-placeholder{min-height:60px;display:flex;align-items:center;justify-content:center;line-height:1.8;text-align:center}
+.ordering-workspace .ordering-status{font-size:.95rem;color:#4b5d79;line-height:1.7}
+.ordering-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:.65rem}
+.activity-question button:focus-visible{outline:3px solid #2456db;outline-offset:4px}
+.activity-question button:disabled{cursor:default}
+.activity-question .ordering-actions button:disabled{opacity:.5}
+@media(max-width:760px){.literacy-home .literacy-mode-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.activity-choices.category-choices{grid-template-columns:1fr}.activity-choices.category-choices .activity-choice-answer{min-height:76px;font-size:1.65rem}.ordering-token{max-width:100%}}
+@media(max-width:420px){.literacy-home .literacy-mode-grid{grid-template-columns:1fr}.ordering-workspace{padding:.8rem}.ordering-answer button,.ordering-bank button{font-size:1.3rem;padding:.6rem .7rem}.ordering-actions>[data-slot=button]{flex:1 1 45%}.ordering-actions>[data-slot=button]:last-child{flex-basis:100%}}
+
+/* Draft choices remain neutral until the dedicated confirmation is pressed. */
+.practice-confirm{display:grid;justify-items:center;gap:.65rem;text-align:center;border-top:1px solid #d5e0f5;padding-top:1rem}
+.practice-confirm p{line-height:1.6;margin:0}
+.practice-confirm>button{min-width:180px;min-height:54px;font-size:1.2rem}
+.practice-selection{font-weight:700;color:#243b5e}
+.practice-choice{display:flex;align-items:stretch;gap:.4rem;min-width:0}
+.practice-choice-answer{flex:1;min-width:0;max-width:100%}
+.word-choices .practice-option-speech{display:flex;flex-direction:column;justify-content:center;align-items:center;flex:0 0 58px;width:58px;min-height:58px;padding:.4rem .15rem;gap:.2rem;font-size:.9rem;line-height:1.3;border-width:2px;border-radius:.75rem;background:#f2f6ff;color:#243b5e}
+.word-choices .practice-option-speech svg{width:1.4rem;height:1.4rem}
+.practice-choice button:focus-visible,.practice-confirm button:focus-visible{outline:3px solid #2456db;outline-offset:4px}
+.word-choices .practice-option-speech:disabled{opacity:.5}
+@media(max-width:640px){.word-choices:has(.practice-option-speech){grid-template-columns:1fr}}
+
+.activity-choice-with-audio>.read-aloud-button{align-self:center;justify-self:center}
+@media(max-width:640px){.activity-choices.shape-choices:has(.read-aloud-button){grid-template-columns:1fr}}
+
+.activity-picture{display:grid;justify-items:center;gap:.75rem;margin:0}.activity-picture img{width:min(100%,380px);height:auto;max-height:300px;object-fit:contain;border:1px solid #dce4f1;border-radius:16px;background:#fffdf7}.activity-picture>div{text-align:center}.activity-relation>.activity-instruction{text-align:center;color:#65738b}
+
+/* Answer choices should read as complete cards, not as loose text across a row. */
+.literacy-game .word-choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;align-items:stretch;margin:1rem 0 1.15rem}
+.literacy-game .practice-choice{display:flex;align-items:stretch;gap:.5rem;min-width:0;padding:.5rem;border:2px solid #d1deef;border-radius:1.1rem;background:linear-gradient(135deg,#f9fbff 0%,#eef4ff 100%);box-shadow:0 4px 0 #dce6f4;transition:border-color .15s,background .15s,transform .15s,box-shadow .15s}
+.literacy-game .practice-choice:has(.practice-choice-answer:hover:not(:disabled)){border-color:#89a9eb;background:#f1f6ff;transform:translateY(-2px);box-shadow:0 6px 0 #d5e2f4}
+.literacy-game .practice-choice:has(.practice-choice-answer.selected){border-color:#6b8fe4;background:#eef4ff}
+.literacy-game .practice-choice:has(.practice-choice-answer.correct){border-color:#55a887;background:#edf9f3;box-shadow:0 4px 0 #d2ecdf}
+.literacy-game .practice-choice:has(.practice-choice-answer.incorrect){border-color:#d79072;background:#fff4ef;box-shadow:0 4px 0 #f2dcd3}
+.literacy-game .practice-choice-answer{display:flex;align-items:center;justify-content:flex-start;gap:.8rem;flex:1;min-width:0;min-height:84px;padding:.7rem .8rem;border:0;border-radius:.8rem;background:#fff;color:#213f69;box-shadow:none;font-size:clamp(1.35rem,2.7vw,1.85rem);font-weight:700;line-height:1.5;text-align:left;transition:background .15s,color .15s}
+.literacy-game .practice-choice-answer:hover:not(:disabled){background:#f8fbff}
+.literacy-game .practice-choice-answer.selected{background:#e7efff;color:#2149a4}
+.literacy-game .practice-choice-answer.correct{background:#e3f7ed;color:#116a4a}
+.literacy-game .practice-choice-answer.incorrect{background:#ffebe5;color:#9a4228}
+.literacy-game .practice-choice-key{display:grid;place-items:center;flex:0 0 2.15rem;width:2.15rem;height:2.15rem;border:2px solid #9db7df;border-radius:50%;background:#edf4ff;color:#315795;font-size:1rem;font-weight:800;line-height:1}
+.literacy-game .practice-choice-answer.selected .practice-choice-key{border-color:#426bd0;background:#dbe7ff;color:#2149a4}
+.literacy-game .practice-choice-answer.correct .practice-choice-key{border-color:#3e9a76;background:#d6f1e3;color:#116a4a}
+.literacy-game .practice-choice-answer.incorrect .practice-choice-key{border-color:#c56d50;background:#ffe0d6;color:#9a4228}
+.literacy-game .practice-choice-answer>svg{width:1.5rem;height:1.5rem;flex:0 0 auto;margin-left:auto}
+.literacy-game .word-choices .practice-option-speech{display:flex;flex:0 0 3.5rem;align-items:center;justify-content:center;width:3.5rem;min-height:0;height:auto;padding:.35rem;border:0;border-radius:.8rem;background:#e4edff;color:#315795;box-shadow:none}
+.literacy-game .word-choices .practice-option-speech:hover:not(:disabled){background:#d3e1ff;color:#2149a4}
+.literacy-game .word-choices .practice-option-speech svg{width:1.5rem;height:1.5rem}
+
+/* The activity modes use the same visual language while keeping their own semantics. */
+.literacy-game .activity-choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;align-items:stretch}
+.literacy-game .activity-choice-with-audio{min-width:0;padding:.5rem;border:2px solid #d1deef;border-radius:1.1rem;background:linear-gradient(135deg,#f9fbff 0%,#eef4ff 100%);box-shadow:0 4px 0 #dce6f4;gap:.5rem;transition:border-color .15s,background .15s,transform .15s,box-shadow .15s}
+.literacy-game .activity-choice-with-audio:has(.activity-choice-answer:hover:not(:disabled)){border-color:#89a9eb;background:#f1f6ff;transform:translateY(-2px);box-shadow:0 6px 0 #d5e2f4}
+.literacy-game .activity-choice-with-audio:has(.activity-choice-answer.selected){border-color:#6b8fe4;background:#eef4ff}
+.literacy-game .activity-choice-with-audio:has(.activity-choice-answer.correct){border-color:#55a887;background:#edf9f3;box-shadow:0 4px 0 #d2ecdf}
+.literacy-game .activity-choice-with-audio:has(.activity-choice-answer.incorrect){border-color:#d79072;background:#fff4ef;box-shadow:0 4px 0 #f2dcd3}
+.literacy-game .activity-choice-answer{min-width:0;min-height:84px;border:0;border-radius:.8rem;background:#fff;color:#213f69;box-shadow:none;font-size:clamp(1.35rem,2.7vw,1.85rem);font-weight:700}
+.literacy-game .activity-choice-answer:hover:not(:disabled){background:#f8fbff}
+.literacy-game .activity-choice-answer.selected{background:#e7efff;color:#2149a4}
+.literacy-game .activity-choice-answer.correct{background:#e3f7ed;color:#116a4a}
+.literacy-game .activity-choice-answer.incorrect{background:#ffebe5;color:#9a4228}
+.literacy-game .activity-choices .activity-option-speech{border:0;border-radius:.8rem;background:#e4edff;color:#315795;box-shadow:none}
+.literacy-game .activity-choices .activity-option-speech:hover:not(:disabled){background:#d3e1ff;color:#2149a4}
+
+.practice-high-contrast .practice-choice,.practice-high-contrast .activity-choice-with-audio{border-color:#111827;background:#fff;box-shadow:0 3px 0 #111827}
+
+@media(max-width:640px){
+  .literacy-game .word-choices,.literacy-game .activity-choices{grid-template-columns:1fr;gap:.75rem}
+  .literacy-game .practice-choice,.literacy-game .activity-choice-with-audio{border-radius:.95rem}
+}

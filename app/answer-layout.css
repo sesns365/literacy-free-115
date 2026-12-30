@@ -1,0 +1,171 @@
+/* Keep the primary action reachable in a normal browser window.  The bar
+   stays inside the question card, so it does not cover the answer choices on
+   small screens or in fullscreen. */
+.literacy-game.practice-font-system {
+  --practice-font-family: "Microsoft JhengHei", "PingFang TC", "Noto Sans TC", sans-serif;
+}
+
+.literacy-game.practice-font-kai {
+  --practice-font-family: "DFKai-SB", "BiauKai", "標楷體", "Kaiti TC", "Noto Serif TC", serif;
+}
+
+.literacy-game.practice-font-iansui {
+  --practice-font-family: "Iansui", "芫荽", "Iansui-Regular", "Noto Serif TC", serif;
+}
+
+.literacy-game.practice-font-iansuiZhuyin {
+  --practice-font-family: "Iansui Zhuyin", "芫荽注音體", "Iansui", "芫荽", "Noto Serif TC", serif;
+}
+
+.literacy-game.practice-font-serif {
+  --practice-font-family: "Noto Serif TC", "Source Han Serif TC", "思源宋體", "PMingLiU", serif;
+}
+
+.literacy-game [class*="activity-prompt"],
+.literacy-game .activity-context,
+.literacy-game .activity-instruction,
+.literacy-game .activity-vocabulary,
+.literacy-game .activity-shape-word,
+.literacy-game .activity-glyph,
+.literacy-game .activity-choice-answer,
+.literacy-game .practice-choice-answer,
+.literacy-game .sentence-prompt,
+.literacy-game .literacy-prompt,
+.literacy-game .reading-token b,
+.literacy-game .ordering-answer button,
+.literacy-game .ordering-bank button {
+  font-family: var(--practice-font-family) !important;
+}
+
+.literacy-game .word-character,
+.literacy-game .shape-option-content > span,
+.literacy-game .shape-option-word {
+  font-family: var(--practice-font-family) !important;
+}
+
+/* Keep the student's attention on the question and reduce empty vertical space. */
+.literacy-game .practice-instruction { text-align: center; margin: .35rem 0; }
+.literacy-game .literacy-prompt { display: flex; align-items: center; justify-content: center; min-height: 100px; padding: .5rem 0; text-align: center; }
+.literacy-game .sentence-prompt, .literacy-game .sentence-text { text-align: center; }
+.literacy-game .activity-prompt { padding: .4rem 0; gap: .55rem; }
+.literacy-game .activity-question { gap: .7rem; }
+.literacy-game .activity-picture img { max-height: 210px; }
+.literacy-game .word-choices { margin: .5rem 0; }
+.literacy-game > .practice-confirm { padding-block: .5rem; }
+.literacy-game > .practice-confirm .muted { font-size: .875rem; }
+.question-card .question-instruction, .question-card .prompt-area { text-align: center; }
+@media (max-height: 900px) and (min-width: 801px) {
+  .literacy-game .literacy-prompt { min-height: 90px; }
+  .literacy-game .practice-choice-answer, .literacy-game .activity-choice-answer { min-height: 70px; }
+  .literacy-game .activity-picture img { max-height: 165px; }
+}
+
+.literacy-game,
+.question-card {
+  scroll-padding-bottom: 7rem;
+}
+
+.literacy-game > .practice-confirm,
+.literacy-game > .practice-next:has(button),
+.literacy-game > .reading-controls,
+.literacy-game .ordering-actions,
+.question-card > .sequential-footer {
+  position: sticky;
+  bottom: 0;
+  z-index: 8;
+  background: rgba(255, 255, 255, 0.97);
+  box-shadow: 0 -8px 18px rgba(35, 57, 92, 0.12);
+  border-radius: 12px;
+  backdrop-filter: blur(6px);
+}
+
+.literacy-game > .practice-confirm,
+.literacy-game > .practice-next:has(button),
+.literacy-game > .reading-controls,
+.literacy-game .ordering-actions {
+  padding: 0.75rem 0.9rem;
+  margin-inline: -0.4rem;
+}
+
+.literacy-game > .practice-confirm {
+  gap: 0.35rem;
+}
+
+/* The confirmation bar must not cover the last answer card.
+   The minifier merges the sticky rule above into one :is() group whose
+   specificity comes from `.practice-next:has(button)` (0,3,1), so this override
+   needs at least the same weight or the bar stays sticky and hides an option. */
+.literacy-game.literacy-game > .practice-confirm.practice-confirm:not(#_) { position: static; box-shadow: none; backdrop-filter: none; }
+
+.literacy-game > .practice-confirm .muted {
+  margin: 0;
+}
+
+.question-card > .sequential-footer {
+  padding: 0.8rem 0 0.25rem;
+  margin-top: 10px;
+}
+
+@media (min-width: 801px) and (max-height: 900px) {
+  .question-card {
+    padding: 18px 24px;
+  }
+
+  .question-card .question-instruction {
+    margin: 12px 0 8px;
+  }
+
+  .question-card .prompt-area {
+    min-height: 125px;
+    padding: 10px;
+  }
+
+  .question-card .choices {
+    margin: 10px 0 12px;
+    gap: 10px;
+  }
+
+  .question-card .choice {
+    min-height: 92px;
+  }
+
+  .question-card .answer-hint {
+    min-height: 54px;
+  }
+
+  .literacy-game {
+    gap: 0.85rem;
+  }
+
+  .literacy-game .literacy-prompt {
+    min-height: 130px;
+    padding: 0.6rem 0;
+  }
+
+  .literacy-game .word-choices {
+    gap: 0.7rem;
+  }
+
+  .literacy-game .practice-choice-answer {
+    min-height: 74px;
+    padding: 0.8rem 0.6rem;
+  }
+}
+
+@media (max-width: 800px) {
+  .literacy-game > .practice-confirm,
+  .literacy-game > .practice-next:has(button),
+  .literacy-game > .reading-controls,
+  .literacy-game .ordering-actions {
+    margin-inline: 0;
+  }
+}
+
+@media (max-width: 550px) {
+  .literacy-game > .practice-confirm,
+  .literacy-game > .practice-next:has(button),
+  .literacy-game > .reading-controls,
+  .literacy-game .ordering-actions {
+    padding: 0.65rem 0;
+  }
+}

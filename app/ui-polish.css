@@ -1,0 +1,310 @@
+/* ui-polish.css — 排版易讀性調整（不改變功能）
+   1. 學生作答：題目指示、進度、按鈕更清楚，行動版按鈕並排
+   2. 老師設定：開關改為兩欄卡片式清單，標籤與開關同一列
+   3. 題庫準備表：表頭固定、首欄固定，橫向捲動有提示
+   4. 觸控目標至少 44px、鍵盤焦點明顯 */
+
+/* ---------- 共用：觸控與焦點 ---------- */
+:where(button, [role="button"], a, select, input[type="checkbox"], input[type="radio"]):focus-visible {
+  outline: 3px solid #2456db;
+  outline-offset: 3px;
+}
+
+/* ---------- 學生作答畫面 ---------- */
+/* 題目指示原本是淺灰色，國小生不易看清楚 */
+.literacy-game .practice-instruction {
+  color: #26406a;
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: .02em;
+}
+
+/* 進度條加粗，題號字級放大 */
+.literacy-game [data-slot="progress"] {
+  height: 10px;
+  border-radius: 999px;
+}
+.literacy-game > .row.spread > span:first-child {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #213f69;
+}
+
+/* 行動版：「暫停」「結束」按鈕並排，不再上下堆疊佔掉半個畫面 */
+.literacy-game > header.row.spread {
+  align-items: flex-start;
+  gap: .75rem;
+}
+.practice-game-actions {
+  display: flex;
+  gap: .5rem;
+  flex-wrap: wrap;
+}
+@media (max-width: 560px) {
+  .literacy-game > header.row.spread {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .literacy-game > header.row.spread > * {
+    flex: 0 0 auto;
+  }
+  .practice-game-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .practice-game-actions > [data-slot="button"] {
+    width: 100%;
+    min-height: 44px;
+    padding-inline: .5rem;
+    font-size: .95rem;
+  }
+}
+
+/* 選項之間留足空間，避免誤觸 */
+.literacy-game .word-choices {
+  gap: .85rem;
+}
+
+/* 確認答案區：與選項區隔開，按鈕在小螢幕滿寬 */
+.literacy-game > .practice-confirm {
+  margin-top: .75rem;
+}
+@media (max-width: 560px) {
+  .literacy-game > .practice-confirm > button,
+  .literacy-game > .practice-confirm > [data-slot="button"] {
+    width: 100%;
+  }
+}
+
+/* ---------- 自由練習頁 ---------- */
+/* 設定齒輪固定在右上角；作答時讓出空間，不壓到「結束練習」按鈕 */
+.free-practice-page .free-settings {
+  margin-bottom: -46px;
+}
+.free-practice-page .literacy-game > header.row.spread {
+  padding-right: 56px;
+}
+@media (max-width: 560px) {
+  .free-practice-page .literacy-game > header.row.spread {
+    padding-right: 0;
+  }
+  .free-practice-page .literacy-game > header.row.spread > div:first-child {
+    padding-right: 56px;
+  }
+}
+/* 「1 選練習方式」「2 選課次」步驟標題與下方按鈕原本貼太近 */
+#practice-mode-step,
+#practice-mode-step ~ h3 {
+  margin-top: 1.5rem;
+  margin-bottom: .75rem;
+  font-size: 1.2rem;
+  color: #213f69;
+}
+
+/* ---------- 老師：識字練習設定 ---------- */
+/* 原本 20 多個開關單欄直排，改成兩欄清單，每列「標籤｜開關」同一行 */
+.practice-settings-grid {
+  display: grid;
+  align-items: start;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-block: 1rem;
+}
+.practice-settings-grid > details {
+  display: block;
+  border: 1px solid #dce4f1;
+  border-radius: 12px;
+  background: #fff;
+  overflow: hidden;
+}
+.practice-settings-grid > details > summary {
+  cursor: pointer;
+  padding: .7rem 1rem;
+  background: #f0f5fc;
+  font-weight: 700;
+  color: #213f69;
+}
+.practice-settings-grid > details[open] > summary { border-bottom: 1px solid #dce4f1; }
+.practice-settings-grid > details > summary:focus-visible { outline: 3px solid #688df0; outline-offset: -3px; }
+.practice-settings-grid .practice-support-note { padding: .5rem 1rem; }
+.practice-settings-grid .practice-setting-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem;
+  min-height: 56px;
+  padding: .55rem 1rem;
+  border-bottom: 1px solid #edf1f7;
+}
+.practice-settings-grid .practice-setting-row:last-child {
+  border-bottom: 0;
+}
+.practice-settings-grid .practice-setting-row:hover {
+  background: #f8faff;
+}
+.practice-settings-grid .practice-setting-row .setting-label {
+  flex: 1 1 auto;
+  font-weight: 600;
+  line-height: 1.5;
+}
+.practice-settings-grid .practice-setting-row .setting-label label {
+  cursor: pointer;
+}
+.practice-settings-grid .practice-setting-row > .row.wrap {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  flex-wrap: nowrap;
+}
+.practice-settings-grid .practice-setting-row > .row.wrap > span {
+  min-width: 2.2em;
+  font-size: .9rem;
+  color: #4d607a;
+}
+@media (max-width: 900px) {
+  .practice-settings-grid {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 480px) {
+  .practice-settings-grid .practice-setting-row {
+    flex-wrap: wrap;
+  }
+}
+
+/* 一般設定列（題量、字體…）：標籤與控制項並排，較省空間 */
+.practice-setting-row:not(.practice-settings-grid .practice-setting-row) {
+  gap: .4rem;
+}
+fieldset > .practice-setting-row + .practice-setting-row {
+  margin-top: .75rem;
+}
+
+/* ---------- 老師：題庫準備情形 ---------- */
+.readiness-table-wrap {
+  max-height: 70vh;
+  background:
+    linear-gradient(to right, #fff 30%, rgba(255, 255, 255, 0)) left center / 40px 100% no-repeat local,
+    linear-gradient(to left, #fff 30%, rgba(255, 255, 255, 0)) right center / 40px 100% no-repeat local,
+    radial-gradient(farthest-side at 100% 50%, rgba(33, 63, 105, .18), transparent) right center / 14px 100% no-repeat scroll;
+}
+.readiness-table thead th {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+}
+.readiness-table thead th:first-child {
+  left: 0;
+  z-index: 3;
+}
+.readiness-table td {
+  background: #fff;
+}
+.readiness-table td.readiness-missing {
+  background: #fff8e9;
+}
+
+/* ---------- 高對比、減少動態 ---------- */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ---------- 老師：題庫準備情形預設收合 ---------- */
+/* 表格很長，預設只顯示一行摘要；點開才看各課明細與篩選。 */
+.readiness-fold {
+  margin-top: .75rem;
+  border: 1px solid #d4deea;
+  border-radius: 12px;
+  background: #fff;
+}
+.readiness-fold > summary {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .4rem 1rem;
+  min-height: 52px;
+  padding: .65rem 1rem;
+  cursor: pointer;
+  list-style: none;
+  border-radius: 12px;
+}
+.readiness-fold > summary::-webkit-details-marker { display: none; }
+.readiness-fold > summary::before {
+  content: "▸";
+  color: #2456db;
+  font-size: 1rem;
+  transition: transform .15s;
+}
+.readiness-fold[open] > summary::before { transform: rotate(90deg); }
+.readiness-fold > summary:hover { background: #f5f8ff; }
+.readiness-fold-title { font-weight: 700; color: #213f69; }
+.readiness-fold-summary { color: #4d607a; font-size: .95rem; }
+.readiness-fold[open] > summary { border-bottom: 1px solid #e6ebf3; border-radius: 12px 12px 0 0; }
+.readiness-fold > :not(summary) { margin-inline: 1rem; }
+.readiness-fold > .readiness-controls { margin-top: 1rem; }
+.readiness-fold > :last-child { margin-bottom: 1rem; }
+
+/* 尚未新增學生時，說明「預覽學生畫面」為何不能按 */
+.preview-student-hint {
+  align-self: center;
+  color: #5b6f8c;
+  font-size: .85rem;
+}
+
+/* ---------- 作答支持（特教常用） ---------- */
+.practice-settings-grid.practice-support-grid { grid-template-columns: 1fr; }
+
+/* 學生畫面：答錯再試一次、點選即作答的提示 */
+.literacy-game .practice-retry-hint {
+  margin: .5rem 0 0;
+  padding: .75rem 1rem;
+  border-radius: 12px;
+  background: #fff6dc;
+  color: #6b4a00;
+  font-size: 1.2rem;
+  font-weight: 700;
+  text-align: center;
+}
+.literacy-game .practice-tap-hint {
+  margin: .5rem 0 0;
+  text-align: center;
+  color: #26406a;
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+/* 原本是淺灰小字，學生讀不到；改成深色、正常字級 */
+.literacy-game .practice-confirm .practice-confirm-help {
+  color: #34507a;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+/* 集點貼紙 */
+.practice-sticker-strip {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  color: #e0a400;
+}
+.practice-sticker-strip svg { width: 18px; height: 18px; fill: currentColor; }
+.practice-sticker-strip b { margin-left: 4px; font-size: .9rem; color: #8a6500; }
+.practice-finish-stickers { display: grid; justify-items: center; gap: .4rem; margin: .5rem 0; }
+.practice-finish-stickers > div { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px; color: #e0a400; }
+.practice-finish-stickers svg { width: 32px; height: 32px; fill: currentColor; }
+.practice-finish-stickers p { font-size: 1.2rem; font-weight: 700; color: #6b4a00; margin: 0; }
+@media (prefers-reduced-motion: no-preference) {
+  .practice-sticker-strip svg:last-of-type { animation: sticker-pop .35s ease-out; }
+  @keyframes sticker-pop { from { transform: scale(.4); } to { transform: scale(1); } }
+}
+
+/* 題目較少的課次：選課時先提醒 */
+.literacy-lessons .lesson-few-hint {
+  color: #8a5a00;
+  font-weight: 650;
+}
